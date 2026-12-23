@@ -1,103 +1,41 @@
-<h1 align="center">Hi 👋, I'm Yogesh Paliwal</h1>
-<h3 align="center">Full Stack Developer | Frontend & Backend Focused</h3>
+# Hi, I'm Yogesh Paliwal 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=23yuvi23&label=Profile%20Views&color=blue&style=for-the-badge" />
-</p>
+I am an early-career AI/GenAI Developer passionate about building practical, scalable LLM-powered applications. My work focuses on bridging the gap between LLM potential and production-ready software using RAG, context engineering, and AI agents.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yogesh-paliwal/">
-    <img src="https://img.shields.io/badge/LinkedIn-Yogesh%20Paliwal-0077B5?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/23yuvi23">
-    <img src="https://img.shields.io/badge/GitHub-23yuvi23-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="mailto:yogeshpaliwal9493@gmail.com">
-    <img src="https://img.shields.io/badge/Email-yogeshpaliwal9493@gmail.com-D14836?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
+Currently working as an **Engineer Intern at Silvereye IT Solutions**.
 
 ---
 
-## 👨‍💻 About Me
-
-I am a **passionate Full Stack Developer** with hands-on experience in building **scalable, secure, and high-performance web applications**.  
-I enjoy working across the stack — from designing clean, responsive frontend interfaces to implementing robust backend logic and APIs.
-
-I focus on:
-- Clean and maintainable code  
-- Real-world, production-oriented projects  
-- Efficient problem-solving and system design  
+### 🚀 Current Focus
+- **AI/GenAI:** Building RAG pipelines, retrieval strategies, context engineering, and AI agents.
+- **Tools:** Developing workflows with Python, LangChain, vector databases, and MCP.
+- **Fundamentals:** Strengthening my background in PyTorch, NLP, and deep learning.
+- **Engineering:** Leveraging AWS, Docker, and DevOps practices to ship robust applications.
 
 ---
 
-## 🛠️ Tech Stack
-
-### 🌐 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
-
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### 🧰 Programming, Tools & Deployment
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,linux,git,github,vscode,postman,vercel" />
-</p>
+### 🛠️ Tech Stack
+- **Core AI/GenAI:** Generative AI, LLMs, RAG, Prompt Engineering, Context Engineering, AI Agents.
+- **Languages & Frameworks:** Python, PyTorch, LangChain, MCP.
+- **Databases:** Vector Databases.
+- **Infrastructure & DevOps:** AWS, Docker, Linux.
 
 ---
 
-## 🚀 Featured Projects
-
-### 🌐 Personal Portfolio Website
-🔗 https://yogeshpaliwal.vercel.app/  
-**Technologies:** React.js, Tailwind CSS, EmailJS, GSAP  
-
-- Personal developer portfolio showcasing projects and skills  
-- Clean, modern, and fully responsive UI  
-- Integrated contact form and smooth animations  
+### 📂 Featured Projects
+*   **[MedConnect](https://23medconnect23.vercel.app/)** — Full-stack healthcare appointment management system (MERN stack).
+*   **[Gemini Clone](https://github.com/23yuvi23/Gemini-Clone)** — A conversational UI powered by the Google Gemini API.
+*   **[HireGenie](https://github.com/23yuvi23/HireGenie)** — AI-powered resume builder project.
 
 ---
 
-### 🏥 MedConnect – Doctor Appointment Platform
-🔗 https://23medconnect23.vercel.app/  
-**Technologies:** React, Node.js, Express.js, MongoDB, Tailwind CSS, Razorpay  
-
-- Full Stack healthcare appointment management system  
-- Role-based access for Patients, Doctors, and Admins  
-- Secure JWT-based authentication  
-- Online payment integration with Razorpay  
-- Fully deployed frontend, admin panel, and backend APIs  
+### 🎓 Education
+- **Master of Computer Applications (MCA)** — Graphic Era Deemed to be University
+- **Bachelor of Computer Engineering** — Graphic Era Hill University (2023 – 2026)
 
 ---
 
-## 🎓 Education
-
-**Bachelor of Computer Applications (BCA)**  
-Graphic Era Hill University, Haldwani  
-CGPA: 8.4 | 2023 – Present  
-
----
-
-## 💼 Work Experience
-
-**Reliance Retail Ltd., Haldwani — Data & Operations Assistant**  
-2022 – 2023  
-
-- Managed daily transaction records and cash reconciliation using SAP  
-- Performed billing, reporting, and stock management tasks  
-- Coordinated with banking teams for audits and cash deposits  
-- Provided customer support and issue resolution at billing counters  
-
----
-
-⭐ Thanks for visiting my GitHub profile.  
-Feel free to explore my repositories and connect with me.
+### 📫 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/yogesh-paliwal/)
+- [X (Twitter)](https://x.com/23yuvi13)
+- Email: [yogeshpaliwal9493@gmail.com](mailto:yogeshpaliwal9493@gmail.com)
