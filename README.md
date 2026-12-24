@@ -25,8 +25,14 @@ AWS · Docker · Full-stack/DevOps fundamentals
 
 ## Featured projects
 
+### AI / GenAI
+
 - **[Gemini Clone](https://github.com/23yuvi23/Gemini-Clone)** — A conversational chat UI powered by the Google Gemini API, built with React and Vite. [Live demo](https://23gemini23.vercel.app/)
 - **[HireGenie](https://github.com/23yuvi23/HireGenie)** — An in-progress AI resume builder built with React, Vite, and Tailwind CSS. Currently includes the landing page, login/signup UI, dashboard, and resume templates; AI integration is in progress.
+
+### Full-stack
+
+- **[MedConnect](https://github.com/23yuvi23/MedConnect)** — A full-stack doctor appointment management system built with the MERN stack, JWT authentication, and Razorpay payments. [Live demo](https://23medconnect23.vercel.app/)
 
 ## Education
 
@@ -35,6 +41,7 @@ AWS · Docker · Full-stack/DevOps fundamentals
 
 ## Connect with me
 
+- Portfolio: [yogeshpaliwal.vercel.app](https://yogeshpaliwal.vercel.app/)
 - LinkedIn: [yogesh-paliwal](https://www.linkedin.com/in/yogesh-paliwal/)
 - X (Twitter): [@23yuvi13](https://x.com/23yuvi13)
 - Email: [yogeshpaliwal9493@gmail.com](mailto:yogeshpaliwal9493@gmail.com)
