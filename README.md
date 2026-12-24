@@ -1,41 +1,40 @@
-Hi, I'm Yogesh Paliwal
+# Hi, I'm Yogesh Paliwal
 
-I'm an early-career AI Developer focused on building practical LLM-powered applications. My work centers on RAG, context engineering, and AI agents using Python, LangChain, vector databases, and MCP. I also bring supporting experience in PyTorch, NLP, deep learning, AWS, Docker, and full-stack development.
+Early-career **AI Developer / GenAI Developer** focused on building practical LLM-powered applications — RAG, prompt and context engineering, and AI agents using Python, LangChain, vector databases, and MCP.
 
-Currently working as an Engineer Intern at Silvereye IT Solutions in Haldwani, Uttarakhand, India.
+Currently working as an **Engineer Intern at Silvereye IT Solutions** in Haldwani, Uttarakhand, India.
 
 ## Current focus
 
 - Building LLM applications with RAG, retrieval, and context engineering
 - Developing AI agents and tool-using LLM workflows
 - Working with Python, LangChain, vector databases, and MCP
-- Strengthening fundamentals in PyTorch, NLP, and deep learning
-- Using AWS, Docker, and DevOps practices to ship working applications
+- Strengthening foundations in PyTorch, NLP, deep learning, and machine learning
+- Using AWS, Docker, and full-stack/DevOps fundamentals to ship working applications
 
 ## Tech stack
 
-Core AI / GenAI
-Generative AI, LLMs, RAG, Prompt Engineering, Context Engineering, AI Agents, LangChain, Vector Databases, MCP
+**Core AI / GenAI**
+Generative AI · LLMs · RAG · Prompt Engineering · Context Engineering · AI Agents · LangChain · Vector Databases · MCP
 
-Languages and frameworks
-Python, PyTorch, LangChain
+**Languages and AI foundations**
+Python · PyTorch · NLP · Deep Learning · Machine Learning
 
-Infrastructure and DevOps
-AWS, Docker, Linux
+**Supporting engineering**
+AWS · Docker · Full-stack/DevOps fundamentals
 
 ## Featured projects
 
-MedConnect — Full-stack healthcare appointment management system built with the MERN stack. Includes role-based access for patients, doctors, and admins, secure JWT authentication, and Razorpay payment integration. Live at https://23medconnect23.vercel.app/
-Gemini Clone — A conversational UI powered by the Google Gemini API, built with React. Repository: https://github.com/23yuvi23/Gemini-Clone
-HireGenie — AI-powered resume builder project. Repository: https://github.com/23yuvi23/HireGenie
+- **[Gemini Clone](https://github.com/23yuvi23/Gemini-Clone)** — A conversational chat UI powered by the Google Gemini API, built with React and Vite.
+- **[HireGenie](https://github.com/23yuvi23/HireGenie)** — An in-progress AI resume builder built with React, Vite, and Tailwind CSS. Currently includes the landing page, login/signup UI, dashboard, and resume templates; AI integration is in progress.
 
 ## Education
 
-Master of Computer Applications (MCA), Graphic Era Deemed to be University
-Bachelor of Computer Engineering, Graphic Era Hill University (2023–2026)
+- **Master of Computer Applications (MCA), Computer Applications** — Graphic Era Deemed to be University
+- **Bachelor's in Computer Engineering** — Graphic Era Hill University, April 2023 – April 2026
 
 ## Connect with me
 
-LinkedIn: https://www.linkedin.com/in/yogesh-paliwal/
-X (Twitter): https://x.com/23yuvi13
-Email: yogeshpaliwal9493@gmail.com
+- LinkedIn: [yogesh-paliwal](https://www.linkedin.com/in/yogesh-paliwal/)
+- X (Twitter): [@23yuvi13](https://x.com/23yuvi13)
+- Email: [yogeshpaliwal9493@gmail.com](mailto:yogeshpaliwal9493@gmail.com)
