@@ -25,13 +25,13 @@ AWS · Docker · Full-stack/DevOps fundamentals
 
 ## Featured projects
 
-- **[Gemini Clone](https://github.com/23yuvi23/Gemini-Clone)** — A conversational chat UI powered by the Google Gemini API, built with React and Vite.
+- **[Gemini Clone](https://github.com/23yuvi23/Gemini-Clone)** — A conversational chat UI powered by the Google Gemini API, built with React and Vite. [Live demo](https://23gemini23.vercel.app/)
 - **[HireGenie](https://github.com/23yuvi23/HireGenie)** — An in-progress AI resume builder built with React, Vite, and Tailwind CSS. Currently includes the landing page, login/signup UI, dashboard, and resume templates; AI integration is in progress.
 
 ## Education
 
-- **Master of Computer Applications (MCA), Computer Applications** — Graphic Era Deemed to be University
-- **Bachelor's in Computer Engineering** — Graphic Era Hill University, April 2023 – April 2026
+- **Master of Computer Applications (MCA)** — Graphic Era Deemed to be University, 2026 – Present
+- **Bachelor of Computer Application (BCA)** — Graphic Era Hill University, Haldwani, 2023 – 2026, 8.4 CGPA
 
 ## Connect with me
 
